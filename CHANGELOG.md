@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.7](https://github.com/jabenninghoff/nasmail/compare/v1.6.6...v1.6.7) (2026-12-03)
+
+
+### Bug Fixes
+
+* update alpine packages ([c2e06bd](https://github.com/jabenninghoff/nasmail/commit/c2e06bda13bacd2457e8631ee82ca7ede0e0a557))
+
 ## [1.6.6](https://github.com/jabenninghoff/nasmail/compare/v1.6.5...v1.6.6) (2026-11-26)
 
 
