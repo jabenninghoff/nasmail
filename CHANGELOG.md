@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.0](https://github.com/jabenninghoff/nasmail/compare/v1.6.7...v1.7.0) (2026-12-04)
+
+
+### Features
+
+* upgrade alpine to 3.25.0 ([e0cbc62](https://github.com/jabenninghoff/nasmail/commit/e0cbc62795782c96d116af97fd43f0b1d1803db2))
+
 ## [1.6.7](https://github.com/jabenninghoff/nasmail/compare/v1.6.6...v1.6.7) (2026-12-03)
 
 
