@@ -2,7 +2,7 @@ alpine-baselayout 3.8.0-r0
 alpine-baselayout-data 3.8.0-r0
 alpine-keys 2.6-r0
 alpine-release 3.25.0-r0
-apk-tools 3.0.11-r0
+apk-tools 3.0.12-r0
 busybox 1.38.0-r9
 busybox-binsh 1.38.0-r9
 ca-certificates-bundle 20261020-r0
@@ -14,7 +14,7 @@ icu-libs 78.3-r0
 keyutils-libs 1.6.3-r4
 krb5-conf 1.0-r2
 krb5-libs 1.22.3-r0
-libapk 3.0.11-r0
+libapk 3.0.12-r0
 libbz2 1.0.8-r6
 libcap2 2.78-r1
 libcom_err 1.47.4-r0
