@@ -1,4 +1,4 @@
-FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 # dovecot 2.4.5-r0 postfix 3.11.8-r0 runit 2.3.1-r0
 # major updates to runit, postfix, or dovecot are features, other updates are fixes
