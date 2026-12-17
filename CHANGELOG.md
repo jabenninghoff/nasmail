@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.7.2](https://github.com/jabenninghoff/nasmail/compare/v1.7.1...v1.7.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* bump alpine from 3.25.0 to 3.25.1 ([db87cdf](https://github.com/jabenninghoff/nasmail/commit/db87cdf7b9127eb523766b807a3e4173d27633b0))
+* update alpine packages ([955cde1](https://github.com/jabenninghoff/nasmail/commit/955cde14fd0bf809619d14bde0fb4f367e554420))
+* update alpine packages ([f1f3265](https://github.com/jabenninghoff/nasmail/commit/f1f3265a7c57b3c27451a07baf93b0bb8339ba2d))
+
 ## [1.7.1](https://github.com/jabenninghoff/nasmail/compare/v1.7.0...v1.7.1) (2026-12-10)
 
 
